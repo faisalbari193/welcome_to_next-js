@@ -1,4 +1,5 @@
 import BreadCrumb from "@/component/BreadCrumb";
+import Link from "next/link";
 import React from "react";
 
 const page = () => {
@@ -23,9 +24,11 @@ const page = () => {
               concepts into reality with clean design and strong performance.
             </p>
 
-            <button className="mt-6 px-6 py-3 bg-black text-white rounded-lg hover:bg-gray-800 transition">
-              Learn More
-            </button>
+            <Link href="/about/learn">
+              <button className="mt-6 px-6 py-3 bg-black text-white rounded-lg hover:bg-gray-800 transition">
+                Learn More
+              </button>
+            </Link>
           </div>
 
           {/* Right Image / Card */}

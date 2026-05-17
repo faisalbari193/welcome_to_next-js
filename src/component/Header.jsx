@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-html-link-for-pages */
 /* eslint-disable @next/next/no-img-element */
 'use client'
 
@@ -8,7 +9,7 @@ const Header = () => {
     <nav className="bg-neutral-primary fixed w-full z-20 top-0 inset-s-0 border-b border-default">
   <div className="max-w-7xl flex flex-wrap items-center justify-between mx-auto p-4">
     <a
-      href="https://flowbite.com/"
+      href="/"
       className="flex items-center space-x-3 rtl:space-x-reverse"
     >
       <img
